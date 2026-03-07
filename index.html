@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Esports - Nhóm 3 Chiến Binh</title>
+    <style>
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; margin: 0; padding: 0; background-color: #121212; color: #e0e0e0; }
+        header { background-color: #1f1f1f; padding: 20px; text-align: center; border-bottom: 3px solid #d32f2f; }
+        h1 { margin: 0; color: #fff; text-transform: uppercase; letter-spacing: 2px; }
+        
+        nav { background-color: #333; display: flex; justify-content: center; padding: 10px; }
+        nav a { color: white; text-decoration: none; padding: 10px 20px; font-weight: bold; text-transform: uppercase; transition: 0.3s; }
+        nav a:hover { background-color: #d32f2f; border-radius: 4px; }
+
+        .hero { background: linear-gradient(45deg, #1a1a1a, #2c3e50); padding: 60px 20px; text-align: center; margin-bottom: 20px; }
+        .hero h2 { font-size: 2.5em; margin-bottom: 10px; color: #d32f2f; }
+        
+        .container { max-width: 1100px; margin: 0 auto; padding: 20px; }
+        .section-title { border-left: 5px solid #d32f2f; padding-left: 15px; margin-bottom: 25px; color: #fff; }
+        
+        .news-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 20px; }
+        .news-card { background: #1f1f1f; border-radius: 8px; padding: 20px; box-shadow: 0 4px 6px rgba(0,0,0,0.3); transition: transform 0.2s; }
+        .news-card:hover { transform: translateY(-5px); background: #252525; }
+        .news-card h3 { color: #d32f2f; margin-top: 0; }
+        
+        footer { background-color: #0f0f0f; text-align: center; padding: 30px 20px; margin-top: 50px; border-top: 1px solid #333; }
+        .members { margin-top: 15px; color: #888; }
+        .members p { margin: 5px 0; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Thế Giới Esports</h1>
+    </header>
+
+    <nav>
+        <a href="#">Trang chủ</a>
+        <a href="#">Tin tức</a>
+        <a href="#">Lịch thi đấu</a>
+        <a href="#">Tuyển thủ</a>
+    </nav>
+
+    <div class="hero">
+        <h2>Đam mê - Kịch tính - Chiến thắng</h2>
+        <p>Cập nhật tin tức nóng hổi về LMHT, CS:GO, Valorant và Dota 2</p>
+    </div>
+
+    <div class="container">
+        <h2 class="section-title">Tin Tức Mới Nhất</h2>
+        <div class="news-grid">
+            <div class="news-card">
+                <h3>Chung Kết Thế Giới LMHT</h3>
+                <p>Tổng hợp kết quả vòng bảng và lịch thi đấu vòng loại trực tiếp. Những đội tuyển hạt giống đang thể hiện sức mạnh vượt trội.</p>
+            </div>
+            <div class="news-card">
+                <h3>Valorant Champions Tour</h3>
+                <p>Những pha highlight đỉnh cao trong tuần thi đấu vừa qua. Phân tích chiến thuật từ các chuyên gia hàng đầu.</p>
+            </div>
+            <div class="news-card">
+                <h3>Thị Trường Chuyển Nhượng</h3>
+                <p>Cập nhật các thương vụ chuyển nhượng tuyển thủ bom tấn mùa giải mới. Ai sẽ là người thay thế vị trí đường giữa?</p>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <h3>Nhóm 3 Chiến Binh</h3>
+        <div class="members">
+            <p>Thành viên:</p>
+            <p>Đặng Hoàng Nam</p>
+            <p>Bùi Hoàng Lộc</p>
+            <p>Lê Đình Công Vinh</p>
+        </div>
+        <p>&copy; 2024 Esports News.</p>
+    </footer>
+</body>
+</html>
